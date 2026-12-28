@@ -1,0 +1,4 @@
+{
+ "payload": "{\"format\":1,\"seq\":1,\"message\":\"\",\"game\":{\"version\":\"0.2.0\",\"date\":\"2026-12-28\",\"notes\":[\"Первая версия, доступная через лаунчер\",\"Открытый город Янтарск: сюжет, подработки и ночные гонки\",\"Можно зайти в каждый магазин с вывеской\",\"Полная русская озвучка\"],\"manifest_url\":\"https://github.com/sadad1213/yantarsk-releases/releases/download/game-v0.2.0/manifest.json.zst\",\"manifest_hash\":\"4711b69c0dae98cde738cf5db0a7831f1c25e4608da8c71a96015e35e2ad0594\",\"size\":611358652,\"download\":340103573}}",
+ "sig": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTGozTlhmKzNFc0xIOFY1N2h6eTk0Sm1vNXlxRkNKaktYV1lyVDd3bVhqQUNQRFVDVjJQYjFMNE9OV0gwa3ljMGtLR0ZzVnBUdHI2RzA5VkxkTnBmT2Z6aWpsMWFUZVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc0MjY0CWZpbGU6cGF5bG9hZC50eHQKUUk0bHlTSDV0NGN2N0xnYWdPY2lvcmNBRjVObk05S1hoa2ptaDJrbFFicElxRnJpZFNvTERIb2tTZnluMGIrcmI4YkhxUmpBUzZFZDd0L0JDeFBrRHc9PQo="
+}
