@@ -1,10 +1,10 @@
 {
- "version": "1.2.0",
- "pub_date": "2026-12-30T16:52:22.853Z",
+ "version": "1.2.1",
+ "pub_date": "2026-12-31T13:59:22.320Z",
  "platforms": {
   "windows-x86_64": {
-   "url": "https://github.com/sadad1213/yantarsk-releases/releases/download/launcher-v1.2.0/YantarskLauncher-Setup.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTGozTlhmKzNFc0RlSURlYkZRTE8rUFJrdWh1MlE1bzVoZ1FnaGVQVDF4VkJDUW9PMjNNMG9tdGZ1bHloN2UyOEk5dHN2dkFoZ2pjamVOTExXUWlPcGc1YnhuYW5GRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ5NTMwCWZpbGU6WWFudGFyc2sgTGF1bmNoZXJfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCmxvN0ZRUFNFNDhLQUh6WHZzdnppdU84ZE44clZlQkZMTTB0UW5hMEdhWXZTN1NlSkVpTjVyZno0QmlJa3MyRHY1dlphZHBFLzlUYktVR211MnRnN0F3PT0K"
+   "url": "https://github.com/sadad1213/yantarsk-releases/releases/download/launcher-v1.2.1/YantarskLauncher-Setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTGozTlhmKzNFc0IxeG1xNjFZeDNIaDNCYVBnYW4yL3N4ZmFtWDBYY2xiSDVQSURrWlVDZnl4MjUrVEJrejJkTTJMNWFKc1RZMUd6RDQ0VEdtQkg3dkxDV3hlYkVzdncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI1NTU2CWZpbGU6WWFudGFyc2sgTGF1bmNoZXJfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCno5eGw3bkdURFlaUzk4dTQySnVJdGxVQTNoUmE5LzVOdVpsMFloU3VHaStBREZUV3NvOHdkZ1g3QzNLVm0zSElIaVNleDRDNnZEZEFVNStSU0h0dUNnPT0K"
   }
  }
 }
